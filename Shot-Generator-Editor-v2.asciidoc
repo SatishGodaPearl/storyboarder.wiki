@@ -1,3 +1,6 @@
+Following are some notes from the top of my head.
+The content on this page was copied from https://github.com/wonderunit/storyboarder/wiki/Shot-Generator-Editor-v2
+
 # The objective of the new "shot generator" is to quickly, easily, lay out and compose shots to insert them into storyboards. 
 
 Opening the shot generator will open the preexisting shot generators scene. If it doesnt exist, a standard scene will be created consisting of 1 person and 1 camera.
