@@ -1,0 +1,111 @@
+# The objective of the new "shot generator" is to quickly, easily, lay out and compose shots to insert them into storyboards. 
+
+Opening the shot generator will open the preexisting shot generators scene. If it doesnt exist, a standard scene will be created consisting of 1 person and 1 camera.
+
+# The actual view of the shot generator contains:
+
+  Buttons that allow you add objects, change modes, save into shot, insert new into storyboarder
+
+  Active view of the active camera
+    shows the camera view
+    correct aspect ratio
+    overlays of helpers,
+    overlay of existing storyboarder drawing
+    ability to select objects
+      ability to move, rotate objects
+    ability to pan and move camera
+
+  Top down view of the scene
+  (Satish Goda:
+        Is this an outline of the scene, scaled down?
+        What if there are objects one above the other?
+  )
+
+    shows the whole scene
+    (Satish Goda:
+        Are we able to group/layer objects together?
+    )
+
+    ability to select objects
+    (Satish Goda:
+        Selecting multiple objects to operate upon?
+    )
+      ability to move, rotate objects
+
+  list of elements in the scene
+  (Satish Goda:
+    This is an outliner right?
+    How about the scene detail view have two modes (and we can choose the mode we want):
+        Top down view
+        Outline view
+  )
+    shows all elements:
+      world
+        world type: open, room (room size)
+        lighting
+      cameras
+        name
+        position
+        rotation
+        fov
+      characters
+        name
+        position
+        scale
+        model
+        pose - (list of poses / thumbnails of poses)
+        simple pose adjust: head, shoulders
+        pose override - poser:
+          window that pops up
+          selection box that allows you to pick an existing pose
+          skeleton representing every bone for selection
+          rotation control - click to drag to rotate, click to reset
+          ability to save pose
+          while posing, you can see it live in the shot view
+      objects
+        name
+        position
+        rotation
+        model
+          select some existing models
+          select a user model on the hard drive
+    ability to add an element
+    (Satish Goda:
+        Can we add elements/models to the vanilla library? If so in which format? gltf, obj?
+        Loading from a shared library in the cloud/internet?
+    )
+
+  list of preset scenes
+    a list of scene presets and thumbnails
+    clicking on a list item will ask to load of the scene 
+    ability to save current scene as a preset
+    (Satish Goda:
+        Sharing of presets to the community!
+    )
+
+  Chat interface 
+
+# Scenarios to use the editor
+
+## BLANK
+    - gives me a standard setup
+    - i first select a preset i want
+    - add some characters
+    - move the camera around
+    - frame it
+    - click insert into storyboarder
+
+## From a generated scene
+    - move stuff around how i want
+    - click insert into storyboarder
+
+## Editing an existing scene
+    - Adding chars/props
+    - Transforming
+    - Moving/framing camera
+    - Insert into storyboarder
+
+## From a drawn storyboard
+
+    - Choose a existing/pre-made template/preset that matches the current drawn storyboard and work from it
+    - OR use deep-learning to figure out what exists in the image and create appropriate 3d scene (:D)
